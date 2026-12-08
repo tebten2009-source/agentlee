@@ -175,10 +175,75 @@
       transition: background 0.2s;
     }
     .btn-blog:hover { background: #02b350; }
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .hero-video-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 36px rgba(30,58,95,0.11);
+      border: 1px solid var(--border);
+    }
+    .hero-video-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #f2dfd8;
+      overflow: hidden;
+    }
+    .hero-video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+    }
+    .video-sound-btn {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(30, 58, 95, 0.88);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: background 0.2s, transform 0.15s;
+    }
+    .video-sound-btn:hover {
+      background: rgba(30, 58, 95, 1);
+      transform: translateY(-1px);
+    }
+    .hero-video-caption {
+      padding: 13px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--white);
+    }
+    .hero-video-caption strong {
+      font-size: 0.92rem;
+      color: var(--primary);
+    }
+    .hero-video-caption span {
+      font-size: 0.84rem;
+      color: var(--text-light);
+    }
     .hero-card {
       background: var(--white);
       border-radius: 16px;
-      padding: 28px;
+      padding: 22px 26px;
       box-shadow: 0 10px 40px rgba(30,58,95,0.08);
       border: 1px solid var(--border);
     }
@@ -558,15 +623,40 @@
           <a href="tel:010-7748-5765" class="btn-outline">전화로 문의하기</a>
         </div>
       </div>
-      <div class="hero-card">
-        <h3>주요 취급 업무</h3>
-        <ul>
-          <li>학교폭력 구제 · 행정심판</li>
-          <li>출입국 · 비자 · 귀화</li>
-          <li>비영리사단법인 설립</li>
-          <li>인허가 · 각종 등록</li>
-          <li>토지보상 · 행정소송 지원</li>
-        </ul>
+      <div class="hero-side">
+        <div class="hero-video-card">
+          <div class="hero-video-wrap">
+            <video
+              id="heroIntroVideo"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="/assets/video/school-violence-intro-poster.jpg"
+              aria-label="학교폭력 상담실 안내 영상"
+            >
+              <source src="/assets/video/school-violence-intro.mp4" type="video/mp4">
+            </video>
+            <button type="button" id="heroSoundToggle" class="video-sound-btn" aria-label="영상 소리 켜기 또는 끄기">
+              🔇 소리 켜기
+            </button>
+          </div>
+          <div class="hero-video-caption">
+            <strong>학교폭력 상담실 인사</strong>
+            <span>혼자 고민하지 마세요, 함께 도와드릴게요</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>주요 취급 업무</h3>
+          <ul>
+            <li>학교폭력 구제 · 행정심판</li>
+            <li>출입국 · 비자 · 귀화</li>
+            <li>비영리사단법인 설립</li>
+            <li>인허가 · 각종 등록</li>
+            <li>토지보상 · 행정소송 지원</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -734,6 +824,30 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var video = document.getElementById('heroIntroVideo');
+      var btn = document.getElementById('heroSoundToggle');
+      if (!video || !btn) return;
+      function syncButton() {
+        btn.textContent = video.muted ? '🔇 소리 켜기' : '🔊 소리 끄기';
+      }
+      function toggleSound() {
+        if (video.muted) {
+          video.muted = false;
+          video.currentTime = 0;
+          video.play().catch(function () {});
+        } else {
+          video.muted = true;
+        }
+        syncButton();
+      }
+      btn.addEventListener('click', toggleSound);
+      video.addEventListener('click', toggleSound);
+      syncButton();
+    })();
+  </script>
 
 </body>
 </html>
