@@ -91,6 +91,18 @@
       transition: background 0.2s;
     }
     .btn-call:hover { background: var(--primary-light); }
+    .btn-mobile-board {
+      display: none;
+      background: var(--primary);
+      color: white;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .btn-mobile-board:hover { background: var(--primary-light); }
 
     .hero {
       padding: 90px 0 80px;
@@ -572,6 +584,7 @@
       .hero-inner, .consult-grid, .career-inner { grid-template-columns: 1fr; }
       .hero h1 { font-size: 2rem; }
       nav { display: none; }
+      .btn-mobile-board { display: inline-block; }
       .header-inner { height: 64px; }
       section { padding: 60px 0; }
       .career { padding: 50px 0; }
@@ -588,9 +601,11 @@
         이성하행정사사무소
         <span>Agent Lee Administrative Office</span>
       </a>
+      <a href="/blog/" class="btn-mobile-board">게시판</a>
       <nav>
         <a href="#career">경력 소개</a>
         <a href="#services">주요 업무</a>
+        <a href="/blog/">게시판</a>
         <a href="#consult">상담 안내</a>
         <a href="#contact">문의하기</a>
         <div class="lang-switch">
@@ -619,6 +634,7 @@
         </div>
         <div class="hero-btns">
           <a href="#consult" class="btn-primary">상담 안내 보기</a>
+          <a href="/blog/" class="btn-outline">홈페이지 게시판</a>
           <a href="https://blog.naver.com/jikim_82" target="_blank" class="btn-blog">네이버 블로그</a>
           <a href="tel:010-7748-5765" class="btn-outline">전화로 문의하기</a>
         </div>
@@ -813,6 +829,7 @@
         <div>
           <h4>SNS</h4>
           <div class="footer-sns">
+            <a href="/blog/">홈페이지 게시판</a>
             <a href="https://blog.naver.com/jikim_82" target="_blank">네이버 블로그</a>
             <a href="https://www.youtube.com/@admin_service_agent" target="_blank">유튜브 채널</a>
             <a href="https://www.facebook.com/leeseongha_agent" target="_blank">페이스북</a>
