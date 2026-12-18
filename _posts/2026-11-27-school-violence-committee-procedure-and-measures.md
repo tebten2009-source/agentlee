@@ -1,8 +1,10 @@
 ---
 layout: post
 title: "학폭위 절차와 처분 단계, 학생부 4년 보존까지"
+description: "학교폭력 사안 통보를 받으면 부모 마음부터 크게 흔들린다. 학폭위 절차와 처분 단계가 어떤 순서로 흐르는지 정확히 알지 못한 채 대응하다 보면, 정작 챙겨야 할 사실관계와 자료를 놓치기 쉽다."
 date: 2026-11-27 15:42:52 +0900
 categories: [안내, 학교폭력]
+tags: [학폭위절차, 학교폭력처분단계, 학폭위, 학교폭력, 학교폭력대책심의위원회, 학생부기재, 학폭위조치없음, 학교폭력전문행정사, 이성하행정사사무소, agentlee]
 permalink: /blog/school-violence-committee-procedure-and-measures/
 ---
 

@@ -1,5 +1,11 @@
 title: "이성하행정사사무소"
-description: "행정사 업무 관련 소식과 정보"
+description: "법원 경력 30년, 가정법원 소년재판 참여 4년, 학교폭력대책심의위원회 위원. 학교폭력 구제, 행정심판, 출입국·비자, 비영리사단법인 설립 안내."
+lang: ko_KR
+timezone: Asia/Seoul
 baseurl: ""
-url: "https://tebten2009-source.github.io/agentlee"
+url: "https://agentlee.kr"
 theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed

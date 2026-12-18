@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "비영리사단법인 설립 절차 및 준비 서류 안내"
+description: "비영리사단법인 설립을 준비하시는 분들을 위해 설립 전 확인사항부터 주무관청 허가, 설립등기, 고유번호증 발급까지의 전체 절차와 주요 준비 서류를 알기 쉽게 정리했습니다."
 date: 2026-12-17 15:00:00 +0900
 categories: [안내, 비영리법인]
 permalink: /blog/nonprofit-association-establishment/

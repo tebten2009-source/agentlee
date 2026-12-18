@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "이성하행정사사무소 블로그 게시 테스트 안내"
+description: "이성하행정사사무소 공식 홈페이지 게시판의 신규 글 등록 및 자동 배포 기능을 확인하기 위해 작성된 테스트 게시글입니다."
 date: 2026-12-17 14:50:00 +0900
 categories: [안내, 행정업무]
 permalink: /blog/mobile-blog-test/
