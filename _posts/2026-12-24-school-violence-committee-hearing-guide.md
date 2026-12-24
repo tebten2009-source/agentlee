@@ -10,6 +10,21 @@ permalink: /blog/school-violence-committee-hearing-guide/
 
 학폭 심의위원회 심의 출석 통지서를 받으면 학생과 보호자 모두 당황하기 쉽다. 심의 당일 어떤 순서로 진행되고 무엇을 준비해 진술해야 하는지 학교폭력예방법과 교육부 사안처리 가이드북 기준으로 정리한다.
 
+<div style="max-width: 360px; margin: 1.5rem auto; text-align: center;">
+  <div style="position: relative; width: 100%; padding-bottom: 177.78%; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14); background: #0b1222;">
+    <iframe
+      src="https://www.youtube.com/embed/aoAvE9XrMtM"
+      title="학폭위 심의 당일, 어떻게 준비하고 진술할까? | 지킴행정사 까미"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p style="margin-top: 0.55rem; font-size: 0.9rem; color: #555;">
+    <a href="https://youtube.com/shorts/aoAvE9XrMtM" target="_blank" rel="noopener noreferrer">유튜브 쇼츠에서 까미 영상 크게 보기</a>
+  </p>
+</div>
+
 ## 학폭 심의위원회 심의 출석 통지와 분리 진술·보호자 동석 원칙
 
 교육지원청 학교폭력대책심의위원회는 심의 개최 일시와 장소, 안건을 대상 학생과 보호자에게 사전에 서면 등으로 통지한다. 출석 통지서에는 사안 개요와 함께 출석이 어려운 경우 서면진술서로 의견진술을 갈음할 수 있다는 안내가 담긴다.
