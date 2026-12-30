@@ -31,7 +31,7 @@ Registering your marriage is only the first step. If an F-6 marriage migrant vis
 #### F-6 Consultation Contact (English)
 - **WhatsApp**: [+82-10-7748-5765 (Direct Chat)](https://wa.me/821077485765)
 - **KakaoTalk ID**: `xingxia`
-- **WeChat ID**: `leexingxia`
+- **WeChat ID**: `axing4you`
 - **Email**: rhehe@daum.net
 - **English Website**: [agentlee.kr/en.html](https://agentlee.kr/en.html)
 
@@ -58,7 +58,7 @@ Registering your marriage is only the first step. If an F-6 marriage migrant vis
 ![F-6 签证预约咨询 - 中文](/assets/img/visa-ep2-zh-4.png)
 
 #### F-6 预约咨询方式（中文）
-- **微信 (WeChat)**：`leexingxia`
+- **微信 (WeChat)**：`axing4you`
 - **WhatsApp**：[+82-10-7748-5765（点击直接咨询）](https://wa.me/821077485765)
 - **KakaoTalk ID**：`xingxia`
 - **电子邮箱**：rhehe@daum.net
@@ -72,6 +72,6 @@ Registering your marriage is only the first step. If an F-6 marriage migrant vis
 
 - **사무소명**: 이성하행정사사무소 (법원 경력 30년)
 - **전화**: 010-7748-5765
-- **카카오톡**: `xingxia` / **WeChat**: `leexingxia` / **WhatsApp**: [+82-10-7748-5765](https://wa.me/821077485765)
+- **카카오톡**: `xingxia` / **WeChat**: `axing4you` / **WhatsApp**: [+82-10-7748-5765](https://wa.me/821077485765)
 - **이메일**: rhehe@daum.net
 - **주소**: 서울시 강북구 화계사1가길 16, 302호 (사전 연락 후 방문 또는 비대면 상담)
